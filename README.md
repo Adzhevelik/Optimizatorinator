@@ -6,7 +6,7 @@
 Разработан в рамках выпускной квалификационной работы «Анализ производительности
 и функционала EVM-совместимых блокчейнов», ИТМО, 2026.
 
-Развёрнутый прототип: https://optimizatorinator.dzhevelik.com
+Развернутый прототип: https://optimizatorinator.dzhevelik.com
 
 ---
 
@@ -34,6 +34,7 @@
 
 ## Структура
 
+```
 ├── backend/
 │   ├── api/              # FastAPI-эндпоинты
 │   ├── core/             # RPC-клиент
@@ -46,7 +47,7 @@
 ├── .env.example
 ├── requirements.txt
 └── README.md
----
+```
 
 ## Быстрый старт
 
