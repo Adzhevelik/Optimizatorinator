@@ -1,0 +1,38 @@
+# Веса моделей
+models/
+*.joblib
+*.pkl
+*.pickle
+
+# Данные
+data/
+*.csv
+
+# Секреты
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Контрольные точки обучения
+*_checkpoint.pkl
+*_partial.csv
+
+# IDE
+.idea/
+.vscode/
+*.DS_Store
+
+# Логи
+*.log
