@@ -6,9 +6,9 @@ Developed as part of the graduation qualifying thesis "Performance and Functiona
 
 **Live demo:** https://optimizatorinator.dzhevelik.com
 
-![Input](docs/screenshot_input.png)
-![24-hour forecast](docs/screenshot_forecast.png)
-![Heatmap](docs/screenshot_heatmap.png)
+![Input](screenshot_input.png)
+![24-hour forecast](screenshot_forecast.png)
+![Heatmap](screenshot_heatmap.png)
 
 ---
 
@@ -94,9 +94,9 @@ Academic research use only.
 
 **Демонстрационная версия:** https://optimizatorinator.dzhevelik.com
 
-![Ввод](docs/screenshot_input.png)
-![Прогноз на 24 часа](docs/screenshot_forecast.png)
-![Тепловая карта](docs/screenshot_heatmap.png)
+![Ввод](screenshot_input.png)
+![Прогноз на 24 часа](screenshot_forecast.png)
+![Тепловая карта](screenshot_heatmap.png)
 
 ---
 
